@@ -1,0 +1,7 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Baobab - Ruby Edition
+# GNOME Disk Usage Analyzer
+
+require_relative 'src-ruby/main'
